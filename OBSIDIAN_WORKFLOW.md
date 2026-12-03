@@ -36,7 +36,6 @@ cover:
   image: "post-title_city-country-photo_photo.jpg"
   alt: "Short description"
   caption: "City, Country"
-home_recent: true
 ---
 ```
 
@@ -93,7 +92,7 @@ The site uses the native form endpoint. Do not restore an inline success message
 1. Run `hugo --cleanDestinationDir`.
 2. Run `python3 scripts/check_site.py` for local links, asset integrity, feeds, forms, and loading budgets.
 3. Review home, essay, story, note, archive, about, subscribe, and 404 at desktop and mobile widths. Check for horizontal page overflow and unreadable text.
-4. Confirm the home header shows `BY DEXTER BOSLEY` without navigation links, followed by the photo, subscribe form, `PINNED`, and `POSTS`. Footer contains About, email, LinkedIn, and copyright. Back and Share appear only in the top header of interior pages.
+4. Confirm the home header shows `BY DEXTER BOSLEY` without navigation links, followed by the photo and a single `POSTS` list in reverse chronological order. Footer contains About, email, LinkedIn, @dexterbosley on X, and copyright. Back and Share appear only in the top header of interior pages.
 5. Confirm titles and browser tabs are uppercase. Post navigation has `< BACK` above `^ SHARE`.
 6. Confirm the photo is responsive, has intrinsic dimensions, and uses a generated WebP instead of the full source JPEG. Confirm CSS and JavaScript are shared fingerprinted assets.
 7. Confirm forms have a real no-JS `action` and `method`, and invalid email input is rejected before submission.

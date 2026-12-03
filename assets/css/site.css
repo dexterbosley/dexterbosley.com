@@ -211,58 +211,8 @@ img {
     object-position: center 78%;
 }
 
-.home-subscribe {
-    width: min(100%, 384px);
-    margin: 0 0 64px;
-}
-
 .about-image img {
     object-position: center 90%;
-}
-
-.home-subscribe form {
-    display: flex;
-    gap: 8px;
-    width: 100%;
-}
-
-.home-subscribe input {
-    appearance: none;
-    min-width: 0;
-    flex: 1;
-    border: 1px solid var(--frame);
-    border-radius: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: var(--type-input);
-    line-height: 1.2;
-    padding: 9px 10px;
-}
-
-.home-subscribe input::placeholder {
-    color: var(--muted);
-}
-
-.home-subscribe button {
-    appearance: none;
-    border: 1px solid var(--link);
-    border-radius: 0;
-    background: var(--link);
-    color: #fff;
-    cursor: pointer;
-    font-family: var(--sans);
-    font-size: var(--type-ui);
-    font-weight: 600;
-    letter-spacing: .1em;
-    line-height: 1.2;
-    padding: 9px 18px;
-    text-transform: uppercase;
-}
-
-.home-subscribe button:hover {
-    border-color: var(--linkhover);
-    background: var(--linkhover);
 }
 
 .home-section {
@@ -333,6 +283,10 @@ img {
     flex-wrap: wrap;
     gap: 0 14px;
     margin: 0;
+}
+
+.social-handle {
+    text-transform: none;
 }
 
 .page-header,
@@ -654,16 +608,6 @@ mark {
         left: -168px;
         width: 136px;
         margin-top: 0;
-    }
-}
-
-@media (max-width: 520px) {
-    .home-subscribe form {
-        gap: 6px;
-    }
-
-    .home-subscribe button {
-        padding-inline: 12px;
     }
 }
 

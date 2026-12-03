@@ -25,21 +25,19 @@ A public journal for essays, stories, notes, and small observations. The site sh
 
 ## Home
 
-- Keep the masthead free of navigation links. About, email, and LinkedIn remain in the footer.
+- Keep the masthead free of navigation links. About, email, LinkedIn, and X remain in the footer.
 - Home image is object-width, left-aligned, 11:7 crop, no visible caption, meaningful alt text.
 - Object width is `min(60%, 384px)` and relaxes to `min(72%, 384px)` at `480px` and below.
-- Subscribe is unboxed: one email input and the filled `receive` button. It is the only filled element on the page.
-- The subscribe form is up to 384px wide and can use the full mobile column so the email field remains usable.
-- `PINNED` uses the curated starter pages; `POSTS` uses `home_recent: true` sorted newest first.
+- `POSTS` lists all published essays, stories, and notes, newest first.
 - Section labels are bold ink uppercase with no updated-date line.
 - Rows show title, type, date, and read time with spacing and no separators. Notes are labeled `comment`.
-- Footer is hushed and includes `about`, `email`, `linkedin`, and `© 2026`, in that order.
+- Footer is hushed and includes `about`, `email`, `linkedin`, `@dexterbosley` on X, and `© 2026`, in that order.
 - About uses a simple bulleted bio with plain-text employer names and Goya's public-domain *The Dog*, with the same object width and 11:7 crop as the home photo. Position the crop to keep the dog visible. It uses the same footer as every interior page.
 
 ## Posts And Content
 
 - Essays, stories, and notes render through `layouts/partials/post-single.html`.
-- All interior pages use `layouts/partials/page-header.html`: title, semantic date when available, and `< BACK` stacked above `^ SHARE`. At 1100px and above the date/actions sit in the left margin; narrower views stack them below the title. Utility-page dates come from their original Git history; error pages have no invented date. Back and Share appear only in the top header. Every page ends with the shared about, email, LinkedIn, and copyright footer.
+- All interior pages use `layouts/partials/page-header.html`: title, semantic date when available, and `< BACK` stacked above `^ SHARE`. At 1100px and above the date/actions sit in the left margin; narrower views stack them below the title. Utility-page dates come from their original Git history; error pages have no invented date. Back and Share appear only in the top header. Every page ends with the shared about, email, LinkedIn, X, and copyright footer.
 - Non-book title images on all pages use the home object width and 11:7 aspect ratio, aligned with the text's left edge. Book/review images remain 180px wide, left-aligned, with their natural portrait proportions.
 - `^ SHARE` uses the native share sheet where available and copies the URL otherwise.
 - All posts require `description`, `cover.image`, `cover.alt`, and `cover.caption`.
@@ -64,7 +62,7 @@ A public journal for essays, stories, notes, and small observations. The site sh
 
 ## Newsletter
 
-- Homepage subscribe must work without JavaScript via listmonk's plain form endpoint.
+- The subscribe page must work without JavaScript via listmonk's plain form endpoint.
 - Use listmonk's native form result until a readable cross-origin API response is available. Never infer success from an opaque `no-cors` response. The optional name on the subscribe page must submit without JavaScript.
 - Email export writes local HTML by default.
 - Draft listmonk campaign creation is opt-in via environment variables and must remain idempotent by slug/title.
