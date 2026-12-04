@@ -16,4 +16,4 @@ cover:
 - Previously DoorDash, Uber, and WeWork
 - Economics at Northwestern University
 - Based in NYC, from the Bay Area
-- Love to ski, walk, and smile
+- and really just bounce about
