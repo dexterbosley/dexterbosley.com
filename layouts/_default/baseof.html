@@ -67,7 +67,7 @@
     <main class="site{{ if not .IsHome }} site-page{{ end }}">
         {{- if .IsHome }}
         <header class="site-header">
-            <h1 class="site-title">BY <a href="/about/" aria-label="About Dexter Bosley">DEXTER BOSLEY</a></h1>
+            <h1 class="site-title">BY <a class="entry-title" style="color: var(--link); text-decoration: none" href="/about/" aria-label="About Dexter Bosley">DEXTER BOSLEY</a></h1>
         </header>
         {{- else }}
         {{ partial "page-header.html" . }}
