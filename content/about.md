@@ -16,3 +16,4 @@ cover:
 - Previously DoorDash, Uber, and WeWork
 - Economics at Northwestern University
 - Based in NYC, from the Bay Area
+- and really just bounce about
