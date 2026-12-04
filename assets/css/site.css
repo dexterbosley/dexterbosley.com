@@ -151,6 +151,20 @@ img {
     text-transform: uppercase;
 }
 
+.site-title a,
+.site-title a:visited {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--muted);
+    text-decoration-thickness: 1px;
+    text-underline-offset: .22em;
+}
+
+.site-title a:hover,
+.site-title a:focus-visible {
+    text-decoration-color: currentColor;
+}
+
 .share-link {
     appearance: none;
     border: 0;
