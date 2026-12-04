@@ -2,7 +2,7 @@
 date: 2025-12-21
 title: "About"
 layout: "about"
-description: "Currently a Product Manager at Ramp focused on developing the core platform. Previously DoorDash, Uber, and WeWork."
+description: "Currently a Product Manager at Ramp. Previously DoorDash, Uber, and WeWork."
 cover:
   image: "/images/about/about_francisco-goya-the-dog-1820-1823_painting.jpg"
   alt: "A small dog peering above a dark slope in Francisco Goya's The Dog"
@@ -12,7 +12,7 @@ cover:
   license: "Public domain"
 ---
 
-- Currently a Product Manager at Ramp focused on developing the core platform
+- Currently a Product Manager at Ramp
 - Previously DoorDash, Uber, and WeWork
 - Economics at Northwestern University
 - Based in NYC, from the Bay Area
