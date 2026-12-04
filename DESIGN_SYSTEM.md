@@ -30,7 +30,7 @@ A public journal for essays, stories, notes, and small observations. The site sh
 - Object width is `min(60%, 384px)` and relaxes to `min(72%, 384px)` at `480px` and below.
 - `POSTS` lists all published essays, stories, and notes, newest first.
 - Section labels are bold ink uppercase with no updated-date line.
-- Rows show title, type, date, and read time with spacing and no separators. Notes are labeled `comment`.
+- Rows show title, type, date, and read time with spacing and no separators. Notes are labeled `note`.
 - Footer is hushed and includes `about`, `email`, `linkedin`, `@dexterbosley` on X, and `© 2026`, in that order.
 - About uses a simple bulleted bio with plain-text employer names and Goya's public-domain *The Dog*, with the same object width and 11:7 crop as the home photo. Position the crop to keep the dog visible. It uses the same footer as every interior page.
 

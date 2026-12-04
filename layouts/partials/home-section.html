@@ -7,7 +7,7 @@
         {{- range $pages }}
         {{- $kind := .Params.type | default .Section -}}
         {{- if or (eq $kind "note") (eq $kind "notes") -}}
-            {{- $kind = "comment" -}}
+            {{- $kind = "note" -}}
         {{- else if eq $kind "essays" -}}
             {{- $kind = "essay" -}}
         {{- else if eq $kind "stories" -}}
