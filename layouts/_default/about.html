@@ -1,7 +1,10 @@
 {{- define "main" }}
 <section class="about-intro" aria-label="About Dexter">
-    <figure class="home-image object-width about-image">
+    <figure class="home-image object-width about-image post-opener">
         {{ partial "responsive-image.html" (dict "page" . "src" .Params.cover.image "alt" .Params.cover.alt "sizes" "(max-width: 480px) calc((100vw - 32px) * .72), (max-width: 672px) calc((100vw - 32px) * .6), 384px" "widths" (slice 320 384 640 768) "loading" "eager" "decoding" "auto" "fetchpriority" "high") }}
+        {{- with .Params.cover.caption }}
+        <figcaption>{{ . }}</figcaption>
+        {{- end }}
     </figure>
     <div class="about-copy">
         {{ .Content }}
